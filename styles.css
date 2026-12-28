@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Questrial&display=swap');
 :root{color-scheme:light;--fondo:#fff;--texto:#4c4c4c;--suave:#f4f4f3;--linea:#e4e4e2;--menta:#a8ffe3}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--fondo:#222;--texto:#eee;--suave:#2e2e2e;--linea:#444}}
 *{box-sizing:border-box;margin:0}
@@ -30,3 +30,14 @@ details{border-bottom:1px solid var(--linea);padding:1.2rem 0;text-align:left}
 summary{cursor:pointer}
 details p{margin-top:.6rem}
 footer{border-top:1px solid var(--linea);text-align:center;padding:2.5rem 1rem;font-size:.8rem}
+.portada{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#000a,#000a),url(fotos/portada.jpg) center/cover,#4c4c4c}
+.franja{background:var(--suave)}
+.centro{text-align:center}
+.fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:3rem;align-items:center}
+.fila .foto{aspect-ratio:4/3;margin:0}
+@media(min-width:720px){.inversa .foto{order:2}}
+footer{background:#1c1c1c;color:#ddd;border:0;padding-top:4rem}
+.neon{font:600 clamp(2.4rem,9vw,4.5rem)/1.3 'Dancing Script',cursive;color:#ffe3c2;text-shadow:0 0 4px #ffb366,0 0 11px #ff8a1f,0 0 24px #ff7a00,0 0 48px #ff6a00;margin-bottom:3.5rem}
+.pie{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;max-width:1000px;margin:auto}
+.pie h3{color:#a8ffe3;margin-bottom:.5rem}
+.pie a{text-decoration:none}

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Questrial&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Dancing+Script:wght@600&display=swap');
 
 :root {
   color-scheme: light;
@@ -37,7 +37,7 @@ html {
 body {
   background: var(--fondo);
   color: var(--texto);
-  font: 400 15px/1.75 'Questrial', -apple-system, BlinkMacSystemFont, sans-serif;
+  font: 400 15px/1.75 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -93,7 +93,7 @@ header {
 }
 
 .marca span {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 1.25rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -125,7 +125,7 @@ nav a[aria-current="page"] {
 
 /* Tipografía */
 h1, h2, h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Montserrat', sans-serif;
   font-weight: 400;
   letter-spacing: 0.015em;
   line-height: 1.12;
@@ -146,7 +146,7 @@ h3 {
 
 .etiqueta {
   display: block;
-  font-family: 'Questrial', sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.22em;
@@ -407,7 +407,7 @@ summary {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 1.3rem;
 }
 
@@ -417,7 +417,7 @@ summary::-webkit-details-marker {
 
 summary::after {
   content: '+';
-  font-family: 'Questrial', sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 1.1rem;
   color: var(--tenue);
   transition: transform 0.25s ease;
@@ -457,7 +457,7 @@ footer {
 }
 
 .pie-firma {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Montserrat', sans-serif;
   font-style: italic;
   font-size: 1.35rem;
   color: var(--texto);
@@ -465,7 +465,7 @@ footer {
 }
 
 .pie h3 {
-  font-family: 'Questrial', sans-serif;
+  font-family: 'Montserrat', sans-serif;
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.2em;
@@ -520,4 +520,44 @@ footer {
   .fila {
     gap: 2.2rem;
   }
+}
+
+/* Legibilidad */
+:root{--tenue:#4f4e4a}
+@media(prefers-color-scheme:dark){:root{--tenue:#c9c7c0}}
+body{font-size:16px}
+h1,h2,h3{font-weight:500;line-height:1.2}
+h1{font-size:clamp(2rem,5vw,3.8rem)}
+nav,.etiqueta,.boton,.enlace-sutil,.subnav,.aviso,.pie h3{font-size:13px;letter-spacing:.1em}
+.tarjeta span,.pie-inferior,footer{font-size:14px}
+img{height:auto}
+
+/* Hero a todo el ancho: título arriba, texto y botón abajo */
+.portada{max-width:none;width:100%;min-height:88vh;min-height:88svh;justify-content:space-between;gap:12rem;padding:2.5rem 1.25rem 3rem;
+background:linear-gradient(to bottom,rgba(0,0,0,.65),rgba(0,0,0,.1) 35%,rgba(0,0,0,.1) 60%,rgba(0,0,0,.75)),url(fotos/portada.jpg) center/cover #242422;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.portada .lugar{margin:0 auto .6rem;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.portada p{margin-left:auto;margin-right:auto}
+.portada div>p:not(.lugar){margin-top:0;margin-bottom:1.5rem;font-size:1.1rem;font-weight:500}
+.portada .boton{background:#fff;color:#1e1e1c;border-color:#fff;text-shadow:none;font-weight:600}
+.portada .boton:hover{background:var(--menta);border-color:var(--menta)}
+
+/* Footer con neón */
+footer{background:#1b1b1a;color:#eee}
+.neon{font:600 clamp(2.4rem,10vw,4.8rem)/1.3 'Dancing Script',cursive;text-align:center;color:#ffe8cf;margin-bottom:3.5rem;text-shadow:0 0 4px #ffb366,0 0 11px #ff8a1f,0 0 24px #ff7a00,0 0 48px #ff6a00}
+.pie p,.pie a,.pie h3,.pie-inferior{color:#d8d6d0}
+.pie a:hover{color:#a8ffe3}
+.redes{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem;margin-top:3rem}
+.redes a{border:1px solid #a8ffe3;color:#a8ffe3;padding:.7rem 1.6rem;text-decoration:none;font-weight:500}
+.redes a:hover{background:#a8ffe3;color:#1b1b1a}
+
+/* Celular */
+@media(max-width:640px){
+header{position:static;padding:1rem .75rem}
+nav{gap:.3rem 1.1rem;letter-spacing:.05em}
+nav a{padding:.35rem 0}
+.rejilla,.rejilla-tres{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem .8rem}
+.tarjeta h3{font-size:1rem;overflow-wrap:anywhere}
+.pie{text-align:center}
+.pie-marca img{margin-left:auto;margin-right:auto}
+.pie-inferior{justify-content:center;text-align:center}
 }

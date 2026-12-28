@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+:root{color-scheme:light;--fondo:#fff;--texto:#4c4c4c;--suave:#f4f4f3;--linea:#e4e4e2;--menta:#a8ffe3}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--fondo:#222;--texto:#eee;--suave:#2e2e2e;--linea:#444}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fondo);color:var(--texto);font:1rem/1.7 'Century Gothic',CenturyGothic,Questrial,sans-serif}
+a{color:inherit}
+header{display:flex;flex-direction:column;align-items:center;gap:.8rem;padding:1.2rem;border-bottom:1px solid var(--linea)}
+header img{width:64px;height:64px;display:block}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.8rem;text-transform:uppercase;font-size:.75rem;letter-spacing:.16em}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--menta)}
+h1,h2,h3{font-weight:400;line-height:1.2}
+h1{font-size:clamp(2rem,6vw,3.6rem);letter-spacing:.04em}
+h2{font-size:1.5rem;margin-bottom:1.5rem}
+h3{font-size:1rem}
+.portada{background:#4c4c4c;color:#fff;text-align:center;padding:clamp(5rem,18vh,10rem) 1.2rem}
+.portada h1{color:var(--menta)}
+.portada p{margin:1rem 0 2rem}
+.boton{display:inline-block;border:1px solid currentColor;padding:.8rem 2rem;text-decoration:none;text-transform:uppercase;font-size:.75rem;letter-spacing:.16em}
+.boton:hover{background:var(--menta);color:#333;border-color:var(--menta)}
+section{max-width:1200px;margin:auto;padding:3.5rem 1.2rem}
+.texto{max-width:680px;text-align:center}
+.texto p{margin-top:1.2rem}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:2rem 1rem}
+.rejilla a{text-decoration:none}
+.foto{aspect-ratio:3/4;background:var(--suave) center/cover;margin-bottom:.8rem}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem}
+.dos div{border-top:1px solid var(--texto);padding-top:1.2rem}
+details{border-bottom:1px solid var(--linea);padding:1.2rem 0;text-align:left}
+summary{cursor:pointer}
+details p{margin-top:.6rem}
+footer{border-top:1px solid var(--linea);text-align:center;padding:2.5rem 1rem;font-size:.8rem}

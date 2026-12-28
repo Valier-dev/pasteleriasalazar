@@ -1,29 +1,180 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Catálogo | Pastelería Salazar Cancún</title>
-<link rel="icon" href="logo.png">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Pastelería Salazar Cancún</title>
+  <meta name="description" content="Catálogo de pasteles de cumpleaños, eventos, individuales y postres de Pastelería Salazar Cancún.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="aviso">Visítanos en Av. 135 y Av. Rancho Viejo</div>
-<header><a href="index.html"><img src="logo.png" alt="Pastelería Salazar"></a><nav><a href="index.html">Inicio</a><a href="catalogo.html" aria-current=page>Catálogo</a><a href="novedades.html">Novedades</a><a href="nosotros.html">Quiénes somos</a><a href="sucursales.html">Sucursales</a><a href="preguntas.html">Preguntas frecuentes</a></nav></header>
+<div class="aviso">Av. 135 Plaza Arka Center · Av. Rancho Viejo · Cancún</div>
+<header>
+  <a class="marca" href="index.html">
+    <img src="logo.png" alt="Pastelería Salazar">
+    <span>Salazar</span>
+  </a>
+  <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html" aria-current="page">Catálogo</a>
+      <a href="novedades.html">Novedades</a>
+      <a href="nosotros.html">Quiénes somos</a>
+      <a href="sucursales.html">Sucursales</a>
+      <a href="preguntas.html">Preguntas</a>
+  </nav>
+</header>
 <main>
-<section id="cumpleanos"><h2>Pasteles de cumpleaños</h2><div class="rejilla"><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/cumpleanos-1.jpg)" role="img" aria-label="Producto 1"></div><h3>Producto 1</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/cumpleanos-2.jpg)" role="img" aria-label="Producto 2"></div><h3>Producto 2</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/cumpleanos-3.jpg)" role="img" aria-label="Producto 3"></div><h3>Producto 3</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/cumpleanos-4.jpg)" role="img" aria-label="Producto 4"></div><h3>Producto 4</h3></a></div></section>
-<section id="eventos"><h2>Eventos</h2><div class="rejilla"><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/eventos-1.jpg)" role="img" aria-label="Producto 1"></div><h3>Producto 1</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/eventos-2.jpg)" role="img" aria-label="Producto 2"></div><h3>Producto 2</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/eventos-3.jpg)" role="img" aria-label="Producto 3"></div><h3>Producto 3</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/eventos-4.jpg)" role="img" aria-label="Producto 4"></div><h3>Producto 4</h3></a></div></section>
-<section id="individuales"><h2>Individuales</h2><div class="rejilla"><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/individuales-1.jpg)" role="img" aria-label="Producto 1"></div><h3>Producto 1</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/individuales-2.jpg)" role="img" aria-label="Producto 2"></div><h3>Producto 2</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/individuales-3.jpg)" role="img" aria-label="Producto 3"></div><h3>Producto 3</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/individuales-4.jpg)" role="img" aria-label="Producto 4"></div><h3>Producto 4</h3></a></div></section>
-<section id="postres"><h2>Postres</h2><div class="rejilla"><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/postres-1.jpg)" role="img" aria-label="Producto 1"></div><h3>Producto 1</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/postres-2.jpg)" role="img" aria-label="Producto 2"></div><h3>Producto 2</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/postres-3.jpg)" role="img" aria-label="Producto 3"></div><h3>Producto 3</h3></a><a href="sucursales.html"><div class="foto" style="background-image:url(fotos/postres-4.jpg)" role="img" aria-label="Producto 4"></div><h3>Producto 4</h3></a></div></section>
+  <div class="cabecera-pagina">
+    <span class="etiqueta">Colección permanente</span>
+    <h1>Catálogo</h1>
+    <p>Explora nuestras líneas de pastelería. Pregunta por disponibilidad diaria y tamaños en cualquiera de nuestras dos sucursales.</p>
+  </div>
 
+  <div class="subnav" aria-label="Categorías del catálogo">
+    <a href="#cumpleanos">Cumpleaños</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#individuales">Individuales</a>
+    <a href="#postres">Postres</a>
+  </div>
+
+  <section id="cumpleanos">
+    <span class="etiqueta">01 · Línea</span>
+    <h2>Pasteles de cumpleaños</h2>
+    <div class="rejilla">
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/cumpleanos-1.jpg)" role="img" aria-label="Pastel de cumpleaños 01"></div></div>
+        <h3>Cumpleaños 01</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/cumpleanos-2.jpg)" role="img" aria-label="Pastel de cumpleaños 02"></div></div>
+        <h3>Cumpleaños 02</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/cumpleanos-3.jpg)" role="img" aria-label="Pastel de cumpleaños 03"></div></div>
+        <h3>Cumpleaños 03</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/cumpleanos-4.jpg)" role="img" aria-label="Pastel de cumpleaños 04"></div></div>
+        <h3>Cumpleaños 04</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="eventos">
+    <span class="etiqueta">02 · Línea</span>
+    <h2>Eventos</h2>
+    <div class="rejilla">
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/eventos-1.jpg)" role="img" aria-label="Pastel para eventos 01"></div></div>
+        <h3>Evento 01</h3>
+        <span>Sobre pedido</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/eventos-2.jpg)" role="img" aria-label="Pastel para eventos 02"></div></div>
+        <h3>Evento 02</h3>
+        <span>Sobre pedido</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/eventos-3.jpg)" role="img" aria-label="Pastel para eventos 03"></div></div>
+        <h3>Evento 03</h3>
+        <span>Sobre pedido</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/eventos-4.jpg)" role="img" aria-label="Pastel para eventos 04"></div></div>
+        <h3>Evento 04</h3>
+        <span>Sobre pedido</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="individuales">
+    <span class="etiqueta">03 · Línea</span>
+    <h2>Individuales</h2>
+    <div class="rejilla">
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/individuales-1.jpg)" role="img" aria-label="Individual 01"></div></div>
+        <h3>Individual 01</h3>
+        <span>Vitrina diaria</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/individuales-2.jpg)" role="img" aria-label="Individual 02"></div></div>
+        <h3>Individual 02</h3>
+        <span>Vitrina diaria</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/individuales-3.jpg)" role="img" aria-label="Individual 03"></div></div>
+        <h3>Individual 03</h3>
+        <span>Vitrina diaria</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/individuales-4.jpg)" role="img" aria-label="Individual 04"></div></div>
+        <h3>Individual 04</h3>
+        <span>Vitrina diaria</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="postres">
+    <span class="etiqueta">04 · Línea</span>
+    <h2>Postres</h2>
+    <div class="rejilla">
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/postres-1.jpg)" role="img" aria-label="Postre 01"></div></div>
+        <h3>Postre 01</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/postres-2.jpg)" role="img" aria-label="Postre 02"></div></div>
+        <h3>Postre 02</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/postres-3.jpg)" role="img" aria-label="Postre 03"></div></div>
+        <h3>Postre 03</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+      <a class="tarjeta" href="sucursales.html">
+        <div class="foto-marco"><div class="foto" style="background-image:url(fotos/postres-4.jpg)" role="img" aria-label="Postre 04"></div></div>
+        <h3>Postre 04</h3>
+        <span>Consultar en sucursal</span>
+      </a>
+    </div>
+  </section>
 </main>
 <footer>
-<p class="neon">¿Pastel?<br>¡Siempre Salazar!</p>
-<div class="pie">
-<div><img src="logo.png" alt="" width="56" height="56"><p>Pastelería Salazar<br>Cancún, Quintana Roo</p></div>
-<div><h3>Explora</h3><p><a href="catalogo.html">Catálogo</a><br><a href="nosotros.html">Quiénes somos</a><br><a href="preguntas.html">Preguntas frecuentes</a></p></div>
-<div><h3>Sucursales</h3><p><a href="sucursales.html">Av. 135, Plaza Arka Center<br>Av. Rancho Viejo 238</a></p></div>
-</div>
+  <div class="pie">
+    <div class="pie-marca">
+      <img src="logo.png" alt="Pastelería Salazar">
+      <p class="pie-firma">¿Pastel? Siempre Salazar.</p>
+      <p>Pastelería artesanal en Cancún, Quintana Roo.</p>
+    </div>
+    <div>
+      <h3>Explora</h3>
+      <ul>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="novedades.html">Novedades</a></li>
+        <li><a href="nosotros.html">Quiénes somos</a></li>
+        <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Sucursales</h3>
+      <ul>
+        <li><a href="sucursales.html">Av. 135, Plaza Arka Center</a></li>
+        <li><a href="sucursales.html">Av. Rancho Viejo 238</a></li>
+        <li>Todos los días · 11:00 a 20:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pie-inferior">
+    <span><span class="punto-menta" aria-hidden="true"></span>Pastelería Salazar Cancún</span>
+    <span>Hecho para celebrar</span>
+  </div>
 </footer>
 </body>
 </html>

@@ -10,7 +10,10 @@ Sitio web estático minimalista y editorial para Pastelería Salazar Cancún, li
 - `nosotros.html` — Historia y filosofía de la pastelería.
 - `sucursales.html` — Direcciones, horarios y enlaces a Google Maps.
 - `preguntas.html` — Preguntas frecuentes en acordeón minimalista.
+- `components.js` — Navegación compartida y pie de página para todas las páginas.
 - `styles.css` — Hoja de estilos única, responsiva y compatible con modo claro/oscuro.
+
+La navegación y el pie se mantienen en `components.js`; al actualizar ese archivo, los cambios se reflejan en todas las páginas.
 
 ## Qué agregar antes de publicar en GitHub
 

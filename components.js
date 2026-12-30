@@ -19,6 +19,10 @@ if (!header) {
 }
 
 header.outerHTML = `
+<<<<<<< HEAD
+=======
+  <div class="aviso">Av. 135 Plaza Arka Center · Av. Rancho Viejo · Cancún</div>
+>>>>>>> 8ba02e7ae5ce7773108509f66d54c6d5c0f316af
   <header>
     <a class="marca" href="index.html">
       <img src="logo.png" alt="Pastelería Salazar">

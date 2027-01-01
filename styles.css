@@ -2,7 +2,7 @@
 
 :root {
   color-scheme: light;
-  --fondo: #faf9f7;
+  --fondo: #ffffff;
   --superficie: #ffffff;
   --texto: #1e1e1c;
   --tenue: #6b6a65;
@@ -71,18 +71,64 @@ header {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--linea);
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-areas:
+    ". marca tema"
+    "nav nav nav";
   align-items: center;
   gap: 0.9rem;
   padding: 1.15rem 1.5rem;
 }
 
 .marca {
+  grid-area: marca;
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
   text-decoration: none;
+}
+
+.theme-toggle {
+  grid-area: tema;
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--suave);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--texto);
+  outline-offset: 3px;
+}
+
+.theme-toggle-icon,
+.theme-toggle-icon svg {
+  display: block;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.theme-toggle-icon svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
 }
 
 .marca img {
@@ -100,6 +146,7 @@ header {
 }
 
 nav {
+  grid-area: nav;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -552,7 +599,8 @@ footer{background:#1b1b1a;color:#eee}
 
 /* Celular */
 @media(max-width:640px){
-header{position:static;padding:1rem .75rem}
+header{position:static;grid-template-columns:1fr 1fr;grid-template-areas:"tema tema" "marca marca" "nav nav";gap:.65rem;padding:.5rem .75rem 1rem}
+.theme-toggle{font-size:11px;padding:.5rem .7rem}
 nav{gap:.3rem 1.1rem;letter-spacing:.05em}
 nav a{padding:.35rem 0}
 .rejilla,.rejilla-tres{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem .8rem}
@@ -670,4 +718,26 @@ nav a{padding:.35rem 0}
   width: 1.4rem;
   height: 1.4rem;
   fill: currentColor;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --fondo: #c5c5c5;
+  --superficie: #ffffff;
+  --texto: #1e1e1c;
+  --tenue: #4f4e4a;
+  --suave: #f2f0ec;
+  --linea: #e5e2da;
+  --acento: #1e1e1c;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fondo: #141413;
+  --superficie: #1b1b19;
+  --texto: #f3f1ed;
+  --tenue: #c9c7c0;
+  --suave: #21211e;
+  --linea: #2e2e2a;
+  --acento: #f3f1ed;
 }

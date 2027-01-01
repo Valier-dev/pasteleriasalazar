@@ -722,7 +722,7 @@ nav a{padding:.35rem 0}
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --fondo: #c5c5c5;
+  --fondo: #ffffff;
   --superficie: #ffffff;
   --texto: #1e1e1c;
   --tenue: #4f4e4a;

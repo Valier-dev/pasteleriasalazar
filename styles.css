@@ -634,3 +634,40 @@ nav a{padding:.35rem 0}
     grid-row: 1;
   }
 }
+
+.whatsapp-flotante {
+  position: fixed;
+  right: calc(1.25rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.15rem;
+  border-radius: 999px;
+  background: #25d366;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-flotante:hover {
+  background: #1ebe5d;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.whatsapp-flotante:focus-visible {
+  outline: 3px solid var(--texto);
+  outline-offset: 3px;
+}
+
+.whatsapp-flotante svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  fill: currentColor;
+}

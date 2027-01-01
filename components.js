@@ -22,7 +22,7 @@ header.outerHTML = `
   <header>
     <a class="marca" href="index.html">
       <img src="logo.png" alt="Pastelería Salazar">
-      <span>Pastelería Salazar Cancún</span>
+      <span>Pastelería Salazar</span>
     </a>
     <button class="theme-toggle" type="button" aria-pressed="false">
       <span class="theme-toggle-icon" aria-hidden="true"></span>
